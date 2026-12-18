@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "end-update:floating_end_ship",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 51928374,
+    "spacing": 16,
+    "separation": 8
+  }
+}

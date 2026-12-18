@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": [
+    "minecraft:end_highlands",
+    "minecraft:end_midlands"
+  ],
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "start_pool": "end-update:floating_end_ship",
+  "size": 1,
+  "start_height": {
+    "type": "minecraft:uniform",
+    "min_inclusive": { "absolute": 75 },
+    "max_inclusive": { "absolute": 105 }
+  },
+  "max_distance_from_center": 80,
+  "use_expansion_hack": false
+}

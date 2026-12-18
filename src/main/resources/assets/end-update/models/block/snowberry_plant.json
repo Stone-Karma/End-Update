@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/chorus_plant",
+  "textures": {
+    "plant": "end-update:block/snowberry_plant"
+  }
+}

@@ -1,0 +1,42 @@
+package mod.ender.update.item;
+
+import mod.ender.update.EndUpdate;
+import net.minecraft.component.type.ConsumableComponent;
+import net.minecraft.component.type.FoodComponent;
+import net.minecraft.entity.effect.StatusEffectInstance;
+import net.minecraft.entity.effect.StatusEffects;
+import net.minecraft.item.Item;
+import net.minecraft.item.consume.ApplyEffectsConsumeEffect;
+import net.minecraft.registry.RegistryKey;
+import net.minecraft.registry.RegistryKeys;
+import net.minecraft.util.Identifier;
+
+import java.util.List;
+
+public class StewedSnowberryItem extends Item {
+
+    public static final RegistryKey<Item> STEWED_SNOWBERRY_KEY = RegistryKey.of(
+            RegistryKeys.ITEM,
+            Identifier.of(EndUpdate.MOD_ID, "stewed_snowberry")
+    );
+
+    public static final FoodComponent FOOD_PROPERTIES = new FoodComponent.Builder()
+            .nutrition(6)
+            .saturationModifier(0.25f)
+            .alwaysEdible()
+            .build();
+
+    public static final ConsumableComponent STEWED_SNOWBERRY_CONSUMABLE = ConsumableComponent.builder()
+            .consumeEffect(new ApplyEffectsConsumeEffect(
+                    List.of(
+                            new StatusEffectInstance(StatusEffects.SATURATION, 1, 0),
+                            new StatusEffectInstance(StatusEffects.REGENERATION, 30, 0)
+                    ),
+                    1.0f
+            ))
+            .build();
+
+    public StewedSnowberryItem(Settings settings) {
+        super(settings);
+    }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": "end-update:snowberry",
+  "result": {
+    "id": "end-update:stewed_snowberry"
+  },
+  "experience": 0.35,
+  "cookingtime": 150
+}
