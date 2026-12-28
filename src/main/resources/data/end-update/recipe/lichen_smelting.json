@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "ingredient": "end-update:lichenous_endstone",
+  "result": {
+    "id": "end-update:blue_lichen"
+  },
+  "experience": 0.35,
+  "cookingtime": 150
+}

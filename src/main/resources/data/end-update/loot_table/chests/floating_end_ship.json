@@ -22,6 +22,14 @@
         },
         {
           "type": "minecraft:item",
+          "name": "end-update:blue_lichen",
+          "weight": 3,
+          "functions": [
+            { "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } }
+          ]
+        },
+        {
+          "type": "minecraft:item",
           "name": "minecraft:ender_pearl",
           "weight": 4,
           "functions": [

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##","##"
+  ],
+  "key": {
+    "#": "end-update:blue_lichen"
+  },
+  "result": {
+    "id": "end-update:blue_lichen_carpet",
+    "count": 3
+  }
+}

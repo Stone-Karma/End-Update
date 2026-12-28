@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "##","##","##"
+  ],
+  "key": {
+    "#": "end-update:lichenous_endstone_bricks"
+  },
+  "result": {
+    "id": "end-update:lichenous_endstone_brick_slab",
+    "count": 6
+  }
+}

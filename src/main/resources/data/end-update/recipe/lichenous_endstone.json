@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "end-update:blue_lichen",
+    "minecraft:end_stone"
+  ],
+  "result": {
+    "id": "end-update:lichenous_endstone",
+    "count": 1
+  }
+}

@@ -3,5 +3,11 @@
   "item.end-update.stewed_snowberry": "Stewed Snowberry",
   "block.end-update.snowberry_plant": "Snowberry Plant",
   "block.end-update.snowberry_flower": "Snowberry Flower",
-  "block.end-update.lichenous_endstone": "Lichenous Endstone"
+  "block.end-update.lichenous_endstone": "Lichenous Endstone",
+  "block.end-update.lichenous_endstone_bricks": "Lichenous Endstone Bricks",
+  "block.end-update.lichenous_endstone_brick_slab": "Lichenous Endstone Brick Slab",
+  "block.end-update.lichenous_endstone_brick_stair": "Lichenous Endstone Brick Stair",
+  "block.end-update.lichenous_endstone_brick_wall": "Lichenous Endstone Brick Wall",
+  "block.end-update.blue_lichen": "Blue Lichen",
+  "block.end-update.blue_lichen_carpet": "Blue Lichen Carpet"
 }
