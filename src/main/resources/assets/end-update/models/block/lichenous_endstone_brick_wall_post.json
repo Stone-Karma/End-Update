@@ -1,0 +1,6 @@
+{
+  "parent": "end-update:block/template_wall_post",
+  "textures": {
+    "wall": "end-update:block/lichenous_endstone_bricks"
+  }
+}
