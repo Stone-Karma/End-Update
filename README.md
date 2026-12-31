@@ -1,9 +1,7 @@
-# End Update
+This is my interpretation of what a end update released by mojang might look like. 
 
-## Setup
+To use this mod:
+Step 1: Get Minecraft Java Editon 1.21.11 and download Fabric Modloader and Fabric API
+Step 2: Save this mod into your mod folder
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
 
-## License
-
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
