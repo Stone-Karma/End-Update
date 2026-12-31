@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "pattern": [
-    "##","##","##"
+    "###"
   ],
   "key": {
     "#": "end-update:lichenous_endstone_bricks"

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/carpet",
   "textures": {
-  "wool": "end_update:block/blue_lichen"
+  "wool": "end-update:block/blue_lichen"
   }
 }

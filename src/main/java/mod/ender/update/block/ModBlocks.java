@@ -5,7 +5,6 @@ import net.minecraft.block.*;
 import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemGroups;
-import net.minecraft.item.Items;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.registry.RegistryKey;
@@ -25,80 +24,70 @@ public class ModBlocks {
             "snowberry_plant",
             SnowberryPlantBlock::new,
             AbstractBlock.Settings.copy(Blocks.CHORUS_PLANT),
-            true,
-            null
+            true
     );
 
     public static final Block SNOWBERRY_FLOWER = register(
             "snowberry_flower",
             settings -> new SnowberryFlowerBlock(SNOWBERRY_PLANT, settings),
             AbstractBlock.Settings.copy(Blocks.CHORUS_FLOWER),
-            true,
-            null
+            true
     );
 
     public static final Block BLUE_LICHEN = register(
             "blue_lichen",
             settings -> new MossBlock(BLUE_LICHEN_PATCH_BONEMEAL, settings),
             AbstractBlock.Settings.copy(Blocks.MOSS_BLOCK).mapColor(MapColor.CYAN),
-            true,
-            null
+            true
     );
+
     public static final Block BLUE_LICHEN_CARPET = register(
             "blue_lichen_carpet",
             CarpetBlock::new,
             AbstractBlock.Settings.copy(Blocks.MOSS_CARPET).mapColor(MapColor.CYAN),
-            true,
-            null
+            true
     );
-
 
     public static final Block LICHENOUS_ENDSTONE = register(
             "lichenous_endstone",
             Block::new,
             AbstractBlock.Settings.copy(Blocks.END_STONE),
-            true,
-            Items.END_STONE
+            true
     );
 
     public static final Block LICHENOUS_ENDSTONE_BRICKS = register(
             "lichenous_endstone_bricks",
             Block::new,
             AbstractBlock.Settings.copy(Blocks.END_STONE_BRICKS),
-            true,
-            Items.END_STONE_BRICKS
+            true
     );
 
     public static final Block LICHENOUS_ENDSTONE_BRICK_SLAB = register(
             "lichenous_endstone_brick_slab",
             SlabBlock::new,
             AbstractBlock.Settings.copy(Blocks.END_STONE_BRICK_SLAB),
-            true,
-            Items.END_STONE_BRICK_SLAB
+            true
     );
 
     public static final Block LICHENOUS_ENDSTONE_BRICK_STAIR = register(
             "lichenous_endstone_brick_stair",
             settings -> new StairsBlock(LICHENOUS_ENDSTONE_BRICKS.getDefaultState(), settings),
             AbstractBlock.Settings.copy(Blocks.END_STONE_BRICK_STAIRS),
-            true,
-            Items.END_STONE_BRICK_STAIRS
+            true
     );
 
     public static final Block LICHENOUS_ENDSTONE_BRICK_WALL = register(
             "lichenous_endstone_brick_wall",
             WallBlock::new,
             AbstractBlock.Settings.copy(Blocks.END_STONE_BRICK_WALL),
-            true,
-            Items.END_STONE_BRICK_WALL
+            true
     );
 
     private static Block register(
             String name,
             Function<AbstractBlock.Settings, Block> blockFactory,
             AbstractBlock.Settings settings,
-            boolean shouldRegisterItem,
-            Item recipeRemainder
+            boolean shouldRegisterItem
     ) {
         RegistryKey<Block> blockKey = keyOfBlock(name);
         Block block = blockFactory.apply(settings.registryKey(blockKey));
@@ -108,9 +97,6 @@ public class ModBlocks {
             Item.Settings itemSettings = new Item.Settings()
                     .registryKey(itemKey)
                     .useBlockPrefixedTranslationKey();
-            if (recipeRemainder != null) {
-                itemSettings.recipeRemainder(recipeRemainder);
-            }
             BlockItem blockItem = new BlockItem(block, itemSettings);
             Registry.register(Registries.ITEM, itemKey, blockItem);
         }

@@ -1,9 +1,9 @@
 {
   "ambientocclusion": false,
   "textures": {
-    "texture": "block/snowberry_plant",
-    "inside": "block/snowberry_plant",
-    "particle": "block/snowberry_plant"
+    "texture": "end-update:block/snowberry_plant",
+    "inside": "end-update:block/snowberry_plant",
+    "particle": "end-update:block/snowberry_plant"
   },
   "elements": [
     {   "from": [ 4, 4, 4 ],
