@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "end-update:block/lichenous_endstone_bricks"
+  }
+}

@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/template_chorus_flower",
-  "textures": {
-    "texture": "end-update:block/snowberry_flower"
-  }
-}

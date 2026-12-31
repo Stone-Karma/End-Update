@@ -1,5 +1,5 @@
 {
-  "parent": "minecraft:block/stairs",
+  "parent": "minecraft:block/outer_stairs",
   "textures": {
     "bottom": "end-update:block/lichenous_endstone_bricks",
     "side": "end-update:block/lichenous_endstone_bricks",

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "end-update:block/lichenous_endstone_brick_slab"
+    },
+    "type=double": {
+      "model": "end-update:block/lichenous_endstone_bricks"
+    },
+    "type=top": {
+      "model": "end-update:block/lichenous_endstone_brick_slab_top"
+    }
+  }
+}

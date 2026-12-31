@@ -2,7 +2,7 @@
   "type": "minecraft:stonecutting",
   "ingrediant": "end-update:lichenous_endstone",
   "result": {
-    "id": "end-update:lichenous_endstone_brick",
+    "id": "end-update:lichenous_endstone_bricks",
     "count": 1
   }
 }

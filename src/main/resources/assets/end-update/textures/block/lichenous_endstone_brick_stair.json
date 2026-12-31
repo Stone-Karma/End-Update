@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/stairs",
-  "textures": {
-    "bottom": "end-update:block/lichenous_endstone_bricks",
-    "side": "end-update:block/lichenous_endstone_bricks",
-    "top": "end-update:block/lichenous_endstone_bricks"
-  }
-}
