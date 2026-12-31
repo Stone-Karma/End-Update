@@ -1,0 +1,7 @@
+{
+  "parent": "end-update:block/snowberry_flower",
+  "textures": {
+    "particle": "end-update:block/snowberry_flower_dead",
+    "texture": "end-update:block/snowberry_flower_dead"
+  }
+}

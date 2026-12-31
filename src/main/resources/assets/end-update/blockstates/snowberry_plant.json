@@ -1,0 +1,82 @@
+{
+  "multipart": [
+    {
+      "when": { "north": "true" },
+      "apply": { "model": "end-update:block/snowberry_plant_side" }
+    },
+    {
+      "when": { "east": "true" },
+      "apply": { "model": "end-update:block/snowberry_plant_side", "uvlock": true, "y": 90 }
+    },
+    {
+      "when": { "south": "true" },
+      "apply": { "model": "end-update:block/snowberry_plant_side", "uvlock": true, "y": 180 }
+    },
+    {
+      "when": { "west": "true" },
+      "apply": { "model": "end-update:block/snowberry_plant_side", "uvlock": true, "y": 270 }
+    },
+    {
+      "when": { "up": "true" },
+      "apply": { "model": "end-update:block/snowberry_plant_side", "uvlock": true, "x": 270 }
+    },
+    {
+      "when": { "down": "true" },
+      "apply": { "model": "end-update:block/snowberry_plant_side", "uvlock": true, "x": 90 }
+    },
+    {
+      "when": { "north": "false" },
+      "apply": [
+        { "model": "end-update:block/snowberry_plant_noside", "weight": 2 },
+        { "model": "end-update:block/snowberry_plant_noside1" },
+        { "model": "end-update:block/snowberry_plant_noside2" },
+        { "model": "end-update:block/snowberry_plant_noside3" }
+      ]
+    },
+    {
+      "when": { "east": "false" },
+      "apply": [
+        { "model": "end-update:block/snowberry_plant_noside", "uvlock": true, "weight": 2, "y": 90 },
+        { "model": "end-update:block/snowberry_plant_noside1", "uvlock": true, "y": 90 },
+        { "model": "end-update:block/snowberry_plant_noside2", "uvlock": true, "y": 90 },
+        { "model": "end-update:block/snowberry_plant_noside3", "uvlock": true, "y": 90 }
+      ]
+    },
+    {
+      "when": { "south": "false" },
+      "apply": [
+        { "model": "end-update:block/snowberry_plant_noside", "uvlock": true, "weight": 2, "y": 180 },
+        { "model": "end-update:block/snowberry_plant_noside1", "uvlock": true, "y": 180 },
+        { "model": "end-update:block/snowberry_plant_noside2", "uvlock": true, "y": 180 },
+        { "model": "end-update:block/snowberry_plant_noside3", "uvlock": true, "y": 180 }
+      ]
+    },
+    {
+      "when": { "west": "false" },
+      "apply": [
+        { "model": "end-update:block/snowberry_plant_noside", "uvlock": true, "weight": 2, "y": 270 },
+        { "model": "end-update:block/snowberry_plant_noside1", "uvlock": true, "y": 270 },
+        { "model": "end-update:block/snowberry_plant_noside2", "uvlock": true, "y": 270 },
+        { "model": "end-update:block/snowberry_plant_noside3", "uvlock": true, "y": 270 }
+      ]
+    },
+    {
+      "when": { "up": "false" },
+      "apply": [
+        { "model": "end-update:block/snowberry_plant_noside", "uvlock": true, "weight": 2, "x": 270 },
+        { "model": "end-update:block/snowberry_plant_noside1", "uvlock": true, "x": 270 },
+        { "model": "end-update:block/snowberry_plant_noside2", "uvlock": true, "x": 270 },
+        { "model": "end-update:block/snowberry_plant_noside3", "uvlock": true, "x": 270 }
+      ]
+    },
+    {
+      "when": { "down": "false" },
+      "apply": [
+        { "model": "end-update:block/snowberry_plant_noside", "uvlock": true, "weight": 2, "x": 90 },
+        { "model": "end-update:block/snowberry_plant_noside1", "uvlock": true, "x": 90 },
+        { "model": "end-update:block/snowberry_plant_noside2", "uvlock": true, "x": 90 },
+        { "model": "end-update:block/snowberry_plant_noside3", "uvlock": true, "x": 90 }
+      ]
+    }
+  ]
+}

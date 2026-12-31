@@ -2,6 +2,8 @@ package mod.ender.update;
 
 import mod.ender.update.block.ModBlocks;
 import mod.ender.update.item.ModItems;
+import mod.ender.update.worldgen.ModFeatures;
+import mod.ender.update.worldgen.ModWorldgen;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.util.Identifier;
 import org.slf4j.Logger;
@@ -17,6 +19,8 @@ public class EndUpdate implements ModInitializer {
 	public void onInitialize() {
 		initialize();
 		ModItems.register();
+		ModFeatures.register();
+		ModWorldgen.register();
 		LOGGER.info("Hello Fabric world!");
 	}
 

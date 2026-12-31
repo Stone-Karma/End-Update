@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "end-update:block/lichenous_endstone_bricks"
+  }
+}
